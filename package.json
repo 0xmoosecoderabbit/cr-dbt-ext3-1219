@@ -1,0 +1,5 @@
+{
+  "name": "cr-dbt-ext3-probe",
+  "private": true,
+  "devDependencies": { "eslint": "^9.0.0" }
+}
